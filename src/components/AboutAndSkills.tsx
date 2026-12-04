@@ -108,10 +108,14 @@ export function AboutAndSkills() {
             {COMPETENCIES.map((item) => (
               <div
                 key={item.id}
-                className="exec-card rounded-xl p-4"
+                className="exec-card group relative overflow-hidden rounded-xl p-4"
               >
+                <div
+                  className="absolute inset-y-0 left-0 w-0.5 bg-[#059669] opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                  aria-hidden="true"
+                />
                 <div className="flex items-start gap-2">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#059669]" />
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#059669] transition-transform duration-200 group-hover:scale-110" />
                   <h4 className="font-heading text-sm font-bold leading-snug text-[#0F172A]">
                     {item.name}
                   </h4>

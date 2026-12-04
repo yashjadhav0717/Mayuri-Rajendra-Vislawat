@@ -29,8 +29,12 @@ export function MetricsStrip() {
             return (
               <div
                 key={metric.id}
-                className="exec-card rounded-2xl p-5 shadow-sm sm:p-6"
+                className="exec-card group relative overflow-hidden rounded-2xl p-5 shadow-sm sm:p-6"
               >
+                <div
+                  className="absolute inset-x-0 top-0 h-0.5 bg-gradient-to-r from-transparent via-[#D97706]/60 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                  aria-hidden="true"
+                />
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <p className="font-heading text-2xl font-extrabold tracking-tight text-[#0F172A] sm:text-[1.625rem]">
