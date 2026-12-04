@@ -18,19 +18,33 @@ export function AboutAndSkills() {
         {/* Compact Profile Grid */}
         <div className="print-single-col mt-7 grid grid-cols-1 gap-5 lg:grid-cols-12">
           {/* Narrative Card (7 cols) */}
-          <div className="exec-card rounded-2xl p-5 sm:p-6 lg:col-span-7">
-            <div className="flex items-center gap-2.5">
-              <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#0F172A] text-white">
-                <Users className="h-4 w-4 text-[#D97706]" />
-              </span>
-              <h3 className="font-heading text-base font-bold text-[#0F172A]">
-                Executive Narrative
-              </h3>
+          <div className="exec-card flex flex-col justify-between rounded-2xl p-5 sm:p-6 lg:col-span-7">
+            <div>
+              <div className="flex items-center gap-2.5">
+                <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#0F172A] text-white">
+                  <Users className="h-4 w-4 text-[#D97706]" />
+                </span>
+                <h3 className="font-heading text-base font-bold text-[#0F172A]">
+                  Executive Narrative
+                </h3>
+              </div>
+
+              <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#334155]">
+                {PROFILE_DATA.aboutNarrative.map((paragraph, index) => (
+                  <p key={index}>{paragraph}</p>
+                ))}
+              </div>
             </div>
 
-            <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#334155]">
-              {PROFILE_DATA.aboutNarrative.map((paragraph, index) => (
-                <p key={index}>{paragraph}</p>
+            <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-[#E2E8F0] pt-4">
+              {PROFILE_DATA.regulatoryMastery.map((item) => (
+                <span
+                  key={item}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs font-semibold text-[#0F172A]"
+                >
+                  <CheckCircle2 className="h-3.5 w-3.5 text-[#059669]" />
+                  <span>{item}</span>
+                </span>
               ))}
             </div>
           </div>

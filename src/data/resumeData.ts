@@ -16,7 +16,9 @@ export const PROFILE_DATA: ProfileData = {
   executiveSummary:
     'Accomplished Customer Grievance Management and NBFC Operations leader with over 11 years of cross-industry experience spanning NBFC, General Insurance, and BPO environments. Proven specialist in RBI CMS and CPGRAM portal governance, zero-breach TAT oversight, executive MIS/KRA reporting, and building high-accountability service teams.',
   aboutNarrative: [
-    'With 11+ years across NBFC, General Insurance, and BPO operations, Mayuri Rajendra Vislawat serves as Assistant Manager – Customer Grievance Management at Poonawalla Fincorp Limited. She leads multi-platform escalation resolution, RBI CMS & CPGRAM portal governance, near-TAT breach prevention, executive MIS/KRA reporting, and cross-functional team mentoring.',
+    'With over 11 years of experience across NBFC, General Insurance, and BPO industries, Mayuri Rajendra Vislawat currently serves as Assistant Manager – Customer Grievance Management at Poonawalla Fincorp Limited. She oversees multi-platform customer escalations and regulatory complaints across RBI CMS and CPGRAM portals while maintaining strict SLA compliance and zero-breach TAT discipline.',
+    'Her career reflects steady growth from frontline customer service at Aegis BPO and Bajaj Allianz General Insurance—where she earned promotion to Junior Team Leader and transitioned to the in-house Grievance Management desk—to leading vendor-site grievance operations at Altruist Technologies and enterprise NBFC governance today.',
+    'Skilled in resolving complex disputes, preparing monthly and quarterly MIS & KRA dashboards, conducting team training, and building strong cross-functional stakeholder relationships to drive faster resolution and lasting customer satisfaction.',
   ],
   currentOrganization: 'Poonawalla Fincorp Limited',
   currentTenureBadge: 'Poonawalla Fincorp Limited • 5+ Years',
