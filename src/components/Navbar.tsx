@@ -1,10 +1,9 @@
 import { useState } from 'react';
-import { ChevronRight, Menu, Printer, X } from 'lucide-react';
+import { ChevronRight, Menu, X } from 'lucide-react';
 import type { NavSectionId } from '../types/portfolio.types';
 
 interface NavbarProps {
   activeSection: NavSectionId;
-  onPrintResume: () => void;
 }
 
 const NAV_LINKS: { id: NavSectionId; label: string }[] = [
@@ -15,7 +14,7 @@ const NAV_LINKS: { id: NavSectionId; label: string }[] = [
   { id: 'education', label: 'Education' },
 ];
 
-export function Navbar({ activeSection, onPrintResume }: NavbarProps) {
+export function Navbar({ activeSection }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const handleLinkClick = () => {
@@ -76,14 +75,6 @@ export function Navbar({ activeSection, onPrintResume }: NavbarProps) {
 
         {/* Desktop Actions */}
         <div className="hidden items-center gap-2.5 lg:flex">
-          <button
-            type="button"
-            onClick={onPrintResume}
-            className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-[#E2E8F0] bg-white px-3.5 py-2 text-sm font-medium text-[#1E293B] transition hover:border-[#CBD5E1] hover:bg-[#F8FAFC]"
-          >
-            <Printer className="h-4 w-4 text-[#475569]" />
-            <span>Print / Save CV</span>
-          </button>
           <a
             href="#contact"
             className="inline-flex items-center gap-1.5 rounded-lg bg-[#0F172A] px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-[#1E293B]"
@@ -131,18 +122,7 @@ export function Navbar({ activeSection, onPrintResume }: NavbarProps) {
             })}
           </nav>
 
-          <div className="mt-4 grid grid-cols-1 gap-2.5 border-t border-[#E2E8F0] pt-4 sm:grid-cols-2">
-            <button
-              type="button"
-              onClick={() => {
-                setMobileOpen(false);
-                onPrintResume();
-              }}
-              className="inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-sm font-medium text-[#0F172A] transition hover:bg-[#F1F5F9]"
-            >
-              <Printer className="h-4 w-4 text-[#475569]" />
-              <span>Print / Save CV</span>
-            </button>
+          <div className="mt-4 grid grid-cols-1 gap-2.5 border-t border-[#E2E8F0] pt-4">
             <a
               href="#contact"
               onClick={handleLinkClick}

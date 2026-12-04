@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Briefcase, CheckCircle2, ShieldCheck } from 'lucide-react';
+import { Briefcase, CheckCircle2 } from 'lucide-react';
 import { EXPERIENCE_TIMELINE } from '../data/resumeData';
 import type { ExperienceEntry } from '../types/portfolio.types';
 
@@ -96,31 +96,27 @@ function BajajTabsCard({ entry }: { entry: ExperienceEntry }) {
 
 export function ExperienceTimeline() {
   return (
-    <section id="experience" className="bg-[#F8FAFC] py-14 sm:py-20">
+    <section id="experience" className="bg-[#F8FAFC] py-10 sm:py-14">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl">
           <p className="text-xs font-bold uppercase tracking-widest text-[#D97706]">
             Career Progression
           </p>
-          <h2 className="mt-2 font-heading text-2xl font-extrabold text-[#0F172A] sm:text-3xl">
+          <h2 className="mt-1.5 font-heading text-2xl font-extrabold text-[#0F172A] sm:text-3xl">
             11+ Years of Enterprise Grievance &amp; Operations Leadership
           </h2>
-          <p className="mt-3 text-base text-[#475569]">
-            Consistent upward trajectory across NBFC regulatory governance, vendor team
-            management, general insurance escalations, and frontline service excellence.
-          </p>
         </div>
 
         {/* Vertical Timeline */}
-        <div className="relative mt-10 pl-7 sm:pl-10">
+        <div className="relative mt-7 pl-7 sm:pl-10">
           {/* Continuous Vertical Spine */}
           <div
             className="absolute bottom-4 left-2.5 top-3 w-0.5 bg-gradient-to-b from-[#059669] via-[#CBD5E1] to-[#E2E8F0] sm:left-4"
             aria-hidden="true"
           />
 
-          <div className="space-y-8">
+          <div className="space-y-5">
             {EXPERIENCE_TIMELINE.map((entry) => {
               const isCurrent = Boolean(entry.isCurrent);
               return (
@@ -145,8 +141,8 @@ export function ExperienceTimeline() {
                   </span>
 
                   {/* Experience Card */}
-                  <div className="exec-card rounded-2xl p-6 sm:p-7">
-                    <div className="flex flex-col justify-between gap-3 border-b border-[#E2E8F0] pb-4 sm:flex-row sm:items-start">
+                  <div className="exec-card rounded-2xl p-5 sm:p-6">
+                    <div className="flex flex-col justify-between gap-2.5 border-b border-[#E2E8F0] pb-3.5 sm:flex-row sm:items-start">
                       <div>
                         <div className="flex flex-wrap items-center gap-2">
                           <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#475569]">
@@ -185,13 +181,9 @@ export function ExperienceTimeline() {
                       </div>
                     </div>
 
-                    <p className="mt-4 text-sm leading-relaxed text-[#475569]">
-                      {entry.summary}
-                    </p>
-
                     {/* Standard Bullet List */}
                     {entry.highlights.length > 0 && (
-                      <ul className="mt-4 space-y-2.5">
+                      <ul className="mt-3.5 space-y-2">
                         {entry.highlights.map((bullet, idx) => (
                           <li
                             key={idx}
@@ -208,19 +200,6 @@ export function ExperienceTimeline() {
                     {entry.nestedRoles && entry.nestedRoles.length > 0 && (
                       <BajajTabsCard entry={entry} />
                     )}
-
-                    {/* Domain Tags */}
-                    <div className="mt-5 flex flex-wrap gap-2 border-t border-[#F1F5F9] pt-4">
-                      {entry.tags.map((tag) => (
-                        <span
-                          key={tag}
-                          className="inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1 text-xs font-medium text-[#334155]"
-                        >
-                          <ShieldCheck className="h-3 w-3 text-[#D97706]" />
-                          <span>{tag}</span>
-                        </span>
-                      ))}
-                    </div>
                   </div>
                 </article>
               );

@@ -21,15 +21,11 @@ const OBSERVED_SECTIONS: NavSectionId[] = [
 export function App() {
   const activeSection = useScrollSpy(OBSERVED_SECTIONS, 'about');
 
-  const handlePrintResume = () => {
-    window.print();
-  };
-
   return (
     <div className="min-h-screen bg-white text-[#334155]">
-      <Navbar activeSection={activeSection} onPrintResume={handlePrintResume} />
+      <Navbar activeSection={activeSection} />
       <main>
-        <Hero onPrintResume={handlePrintResume} />
+        <Hero />
         <MetricsStrip />
         <AboutAndSkills />
         <ExperienceTimeline />

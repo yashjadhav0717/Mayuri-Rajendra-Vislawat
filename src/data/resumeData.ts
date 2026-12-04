@@ -16,8 +16,7 @@ export const PROFILE_DATA: ProfileData = {
   executiveSummary:
     'Accomplished Customer Grievance Management and NBFC Operations leader with over 11 years of cross-industry experience spanning NBFC, General Insurance, and BPO environments. Proven specialist in RBI CMS and CPGRAM portal governance, zero-breach TAT oversight, executive MIS/KRA reporting, and building high-accountability service teams.',
   aboutNarrative: [
-    'With more than a decade on the front lines and in leadership across financial services, Mayuri Rajendra Vislawat bridges regulatory precision with customer-first operational execution. Currently serving as Assistant Manager – Customer Grievance Management at Poonawalla Fincorp Limited, she leads multi-platform escalation resolution across lending lifecycles while safeguarding strict RBI and Ombudsman compliance.',
-    'Her career reflects steady, merit-driven progression—from frontline inbound telecom and insurance advisory at Aegis BPO and Bajaj Allianz General Insurance, through Junior Team Leader and in-house Grievance Management transitions, to managing vendor-site operations at Altruist Technologies and enterprise NBFC governance today.',
+    'With 11+ years across NBFC, General Insurance, and BPO operations, Mayuri Rajendra Vislawat serves as Assistant Manager – Customer Grievance Management at Poonawalla Fincorp Limited. She leads multi-platform escalation resolution, RBI CMS & CPGRAM portal governance, near-TAT breach prevention, executive MIS/KRA reporting, and cross-functional team mentoring.',
   ],
   currentOrganization: 'Poonawalla Fincorp Limited',
   currentTenureBadge: 'Poonawalla Fincorp Limited • 5+ Years',
@@ -42,19 +41,19 @@ export const PROFILE_DATA: ProfileData = {
     {
       id: 'phone',
       label: 'Mobile Number',
-      value: '[Mobile Number]',
+      value: '+91 7219103046',
       helperText: 'Direct executive line',
     },
     {
       id: 'email',
       label: 'Email Address',
-      value: '[Email ID]',
+      value: 'mayurivislawat.mv@gmail.com',
       helperText: 'Preferred for interview & role inquiries',
     },
     {
       id: 'location',
       label: 'Location',
-      value: '[Location]',
+      value: 'Pune, India',
       helperText: 'Available for hybrid / onsite leadership',
     },
   ],
@@ -96,178 +95,69 @@ export const KPI_METRICS: KpiMetric[] = [
 ];
 
 export const COMPETENCIES: CompetencyItem[] = [
-  // Regulatory & NBFC Ops (7 Core Competencies)
   {
     id: 'comp-1',
-    name: 'RBI CMS Portal Governance',
+    name: 'RBI CMS & CPGRAM Portal Governance',
     category: 'Regulatory & NBFC Ops',
     kind: 'Core Competency',
     description:
-      'End-to-end allocation, monitoring, and compliant closure of cases logged on the Reserve Bank of India Complaint Management System.',
+      'End-to-end allocation, monitoring, and compliant closure across RBI CMS and CPGRAM portals.',
   },
   {
     id: 'comp-2',
-    name: 'CPGRAM Portal Management',
-    category: 'Regulatory & NBFC Ops',
-    kind: 'Core Competency',
-    description:
-      'Timely tracking, stakeholder coordination, and resolution of Centralised Public Grievance Redress and Monitoring System escalations.',
-  },
-  {
-    id: 'comp-3',
     name: 'Ombudsman & Executive Escalations',
     category: 'Regulatory & NBFC Ops',
     kind: 'Core Competency',
     description:
-      'Handling high-priority escalations originating from Ombudsman channels, CEO/HOD desks, Head of Customer Service, and social media.',
+      'Resolving high-priority escalations from Ombudsman, CEO/HOD desks, and social media.',
+  },
+  {
+    id: 'comp-3',
+    name: 'Near-TAT & Zero-Breach SLA Control',
+    category: 'Regulatory & NBFC Ops',
+    kind: 'Core Competency',
+    description:
+      'Proactive near-TAT tracking and aging reviews to prevent regulatory SLA breaches.',
   },
   {
     id: 'comp-4',
-    name: 'Proactive Near-TAT & SLA Compliance',
+    name: 'NBFC Lending & Dispute Resolution',
     category: 'Regulatory & NBFC Ops',
     kind: 'Core Competency',
     description:
-      'Daily aging audits and proactive near-TAT tracking across internal queues to prevent regulatory or internal SLA breaches.',
+      'Interest rate disputes, penalty waivers, collections, loan closures, mandates, and disbursements.',
   },
   {
     id: 'comp-5',
-    name: 'NBFC Lending Lifecycle Operations',
-    category: 'Regulatory & NBFC Ops',
+    name: 'MIS Dashboards, KRA & MBR Reporting',
+    category: 'Leadership & MIS',
     kind: 'Core Competency',
     description:
-      'Resolving complex queries covering loan disbursements, mandate registration issues, loan closures, and promotional call suppression.',
+      'Monthly/quarterly MIS, KRA tracking, and Monthly Business Review (MBR) client decks.',
   },
   {
     id: 'comp-6',
-    name: 'Dispute, Waiver & Collection Resolution',
-    category: 'Regulatory & NBFC Ops',
+    name: 'Team Leadership & Workforce Rostering',
+    category: 'Leadership & MIS',
     kind: 'Core Competency',
     description:
-      'Structured resolution of interest rate disputes, penalty waiver assessments, and collection-related customer complaints.',
+      'Managing in-house and vendor teams, rosters, AHT, shrinkage, attrition, and onboarding.',
   },
   {
     id: 'comp-7',
-    name: 'General Insurance Claims & Endorsements',
-    category: 'Regulatory & NBFC Ops',
+    name: 'Stakeholder Coordination & Root-Cause Fix',
+    category: 'Leadership & MIS',
     kind: 'Core Competency',
     description:
-      'Deep domain grounding in Motor, Non-Motor, Health, and Travel policies including cashless/reimbursement claim guidance and renewals.',
+      'Partnering across internal departments and clients to speed up resolution and process compliance.',
   },
-
-  // Leadership & MIS (6 Core Competencies — Total Core Competencies = 13)
   {
     id: 'comp-8',
-    name: 'Grievance & Operations Team Leadership',
-    category: 'Leadership & MIS',
-    kind: 'Core Competency',
-    description:
-      'Supervising in-house and vendor-site grievance and endorsement teams to deliver consistent quality and turnaround discipline.',
-  },
-  {
-    id: 'comp-9',
-    name: 'MIS Dashboards & KRA Reporting',
-    category: 'Leadership & MIS',
-    kind: 'Core Competency',
-    description:
-      'Designing and publishing monthly and quarterly MIS and KRA performance dashboards for operational and leadership visibility.',
-  },
-  {
-    id: 'comp-10',
-    name: 'Monthly Business Review (MBR) Delivery',
-    category: 'Leadership & MIS',
-    kind: 'Core Competency',
-    description:
-      'Preparing and presenting executive MBR decks detailing volume trends, SLA adherence, productivity, and corrective action plans.',
-  },
-  {
-    id: 'comp-11',
-    name: 'Workforce Rostering, Shrinkage & Attrition',
-    category: 'Leadership & MIS',
-    kind: 'Core Competency',
-    description:
-      'Building weekly and monthly shift rosters while tracking shrinkage, attrition, AHT, and queue call-flow balance.',
-  },
-  {
-    id: 'comp-12',
-    name: 'Cross-Departmental Root-Cause Analysis',
-    category: 'Leadership & MIS',
-    kind: 'Core Competency',
-    description:
-      'Partnering across Credit, Collections, Operations, and Policy teams to eliminate systemic friction and recurring complaint drivers.',
-  },
-  {
-    id: 'comp-13',
-    name: 'Onboarding, Coaching & Mentoring',
-    category: 'Leadership & MIS',
-    kind: 'Core Competency',
-    description:
-      'Mentoring new hires on regulatory expectations, CRM/CMS workflows, escalation etiquette, and zero-error documentation.',
-  },
-
-  // Soft Skills (8 Soft Skills)
-  {
-    id: 'soft-1',
-    name: 'Executive Stakeholder Communication',
+    name: 'De-escalation, Empathy & Communication',
     category: 'Soft Skills',
     kind: 'Soft Skill',
     description:
-      'Clear, concise reporting and escalation alignment with department heads, executive leadership, and external clients.',
-  },
-  {
-    id: 'soft-2',
-    name: 'De-escalation & Conflict Resolution',
-    category: 'Soft Skills',
-    kind: 'Soft Skill',
-    description:
-      'Calmly diffusing high-friction customer interactions and live escalation calls into constructive, policy-aligned outcomes.',
-  },
-  {
-    id: 'soft-3',
-    name: 'Empathetic Active Listening',
-    category: 'Soft Skills',
-    kind: 'Soft Skill',
-    description:
-      'Understanding customer pain points accurately on first contact to prevent repeat escalations and rebuild brand trust.',
-  },
-  {
-    id: 'soft-4',
-    name: 'Analytical Problem Solving',
-    category: 'Soft Skills',
-    kind: 'Soft Skill',
-    description:
-      'Diagnosing multi-touch operational breakdowns across systems, waivers, and mandates with structured rigor.',
-  },
-  {
-    id: 'soft-5',
-    name: 'Attention to Regulatory Detail',
-    category: 'Soft Skills',
-    kind: 'Soft Skill',
-    description:
-      'Ensuring every regulatory submission and customer closure note withstands audit and Ombudsman scrutiny.',
-  },
-  {
-    id: 'soft-6',
-    name: 'Composure Under High-Priority Pressure',
-    category: 'Soft Skills',
-    kind: 'Soft Skill',
-    description:
-      'Maintaining decision accuracy and SLA discipline during peak complaint spikes and time-sensitive executive escalations.',
-  },
-  {
-    id: 'soft-7',
-    name: 'Cross-Functional Collaboration',
-    category: 'Soft Skills',
-    kind: 'Soft Skill',
-    description:
-      'Building cooperative working relationships with internal ops, collections, vendor partners, and support units.',
-  },
-  {
-    id: 'soft-8',
-    name: 'Accountability & Ownership Mindset',
-    category: 'Soft Skills',
-    kind: 'Soft Skill',
-    description:
-      'Owning cases end-to-end from allocation through root-cause resolution and verified customer closure.',
+      'Conflict resolution, active listening, and executive-ready written and verbal communication.',
   },
 ];
 
@@ -282,12 +172,11 @@ export const EXPERIENCE_TIMELINE: ExperienceEntry[] = [
     summary:
       'Leading multi-platform customer grievance governance, regulatory portal oversight, and MIS/KRA execution for a premier NBFC.',
     highlights: [
-      'Manage end-to-end multi-platform grievance resolution spanning interest rate disputes, collection complaints, penalty waivers, loan closure formalities, mandate issues, disbursement delays, and promotional call complaints.',
-      'Govern case allocation, tracking, and compliant closure across RBI CMS and CPGRAM regulatory portals.',
-      'Drive cross-departmental coordination across Operations, Collections, Credit, and Service teams to secure timely root-cause resolutions.',
-      'Compile and publish monthly and quarterly MIS & KRA dashboards to track escalation trends, team throughput, and SLA compliance.',
-      'Execute proactive near-TAT monitoring and aging interventions to prevent regulatory or internal SLA breaches.',
-      'Mentor and onboard new team members on grievance protocols, regulatory sensitivity, and quality closure standards.',
+      'Resolve multi-platform grievances covering interest rate disputes, collections, penalty waivers, loan closures, mandates, disbursements, and promotional calls.',
+      'Manage RBI CMS and CPGRAM portals for complaint allocation, monitoring, and compliant closure.',
+      'Identify and share near-TAT cases proactively to prevent TAT breaches while coordinating with internal stakeholders.',
+      'Prepare monthly/quarterly MIS dashboards and KRA reports to track team performance and process compliance.',
+      'Guide and train new team members on grievance procedures and customer communication.',
     ],
     tags: [
       'RBI CMS Portal',
@@ -306,10 +195,9 @@ export const EXPERIENCE_TIMELINE: ExperienceEntry[] = [
     summary:
       'Directed vendor-site grievance and endorsement operations with full accountability for workforce metrics and client governance.',
     highlights: [
-      'Led the vendor-site grievance and endorsement team, supervising daily case workflows, queue prioritization, and resolution quality.',
-      'Tracked core operational metrics including shrinkage, attrition, and agent productivity to maintain steady SLA delivery.',
-      'Prepared and managed weekly and monthly shift rosters aligned to incoming grievance and endorsement volumes.',
-      'Built and delivered Monthly Business Review (MBR) presentations to client leadership summarizing performance, insights, and action plans.',
+      'Led the vendor-site Grievance and Endorsement team, supervising daily workflows and operational targets.',
+      'Monitored shrinkage, attrition, and productivity while preparing weekly and monthly team rosters.',
+      'Prepared Monthly Business Review (MBR) decks, presented updates to clients, and coordinated stakeholder resolutions.',
     ],
     tags: ['Team Leadership', 'Vendor Operations', 'MBR Presentations', 'Workforce Rostering'],
   },
@@ -330,9 +218,10 @@ export const EXPERIENCE_TIMELINE: ExperienceEntry[] = [
         roleTitle: 'Grievance Management Specialist (In-House)',
         transitionNote: 'Internal transition upon moving in-house',
         highlights: [
-          'Selected during internal transition to in-house operations to manage sensitive, high-priority customer escalations.',
-          'Resolved critical escalations routed from Customer Service, Head of Customer Service, HOD, CEO office, and social media channels.',
-          'Coordinated cross-departmentally across claims, underwriting, and policy servicing to conduct root-cause analysis and achieve permanent closures.',
+          'Transitioned internally to the grievance management team following the process move in-house.',
+          'Handled high-priority escalations received across multiple platforms including Customer, Head Customer Service / Grievance Redressal Officer (HOD/GRO), CEO, and social media channels.',
+          'Coordinated with relevant departments across claims, underwriting, and policy servicing to investigate and resolve complex customer complaints.',
+          'Ensured timely complaint resolution alongside clear, empathetic customer communication.',
         ],
       },
       {
@@ -341,20 +230,23 @@ export const EXPERIENCE_TIMELINE: ExperienceEntry[] = [
         roleTitle: 'Junior Team Leader – Customer Service Operations',
         transitionNote: 'Merit-based promotion from frontline advisory',
         highlights: [
-          'Promoted on merit to supervise frontline customer service associates and uphold service quality benchmarks.',
-          'Monitored team Average Handle Time (AHT), break adherence, and real-time call-flow distribution across queues.',
-          'Prepared weekly team rosters and shift schedules while stepping in personally to resolve live customer escalation calls.',
+          'Promoted to Junior Team Leader based on consistent performance.',
+          'Monitored team Average Handling Time (AHT) and overall operational performance.',
+          'Prepared weekly team rosters and managed shift schedules.',
+          'Handled live customer escalation calls and ensured appropriate, timely resolutions.',
+          'Managed team breaks and call flow to maintain smooth queue operations.',
         ],
       },
       {
         id: 'bajaj-cs',
         tabLabel: 'Customer Service',
-        roleTitle: 'Customer Service Executive',
+        roleTitle: 'Senior Executive Customer Service',
         transitionNote: 'Foundation across Motor, Non-Motor, Health & Travel lines',
         highlights: [
-          'Managed inbound customer queries across Motor, Non-Motor, Health, and Travel insurance portfolios.',
-          'Guided policyholders on cashless and reimbursement claim procedures, claim registration, policy renewals, and policy terms.',
-          'Processed policy endorsements accurately while delivering empathetic first-contact resolution.',
+          'Handled inbound customer calls related to motor, non-motor, health, and travel insurance.',
+          'Assisted customers with claim registration and insurance renewal procedures, and guided them through cashless and reimbursement claim processes.',
+          'Explained insurance policy terms and conditions clearly while raising and processing policy endorsement requests.',
+          'Resolved customer queries accurately while maintaining high service quality.',
         ],
       },
     ],
@@ -368,9 +260,10 @@ export const EXPERIENCE_TIMELINE: ExperienceEntry[] = [
     summary:
       'Built strong frontline customer service discipline handling high-volume inbound telecom queries and technical troubleshooting.',
     highlights: [
-      'Resolved inbound telecom customer queries covering mobile recharge offers, prepaid/postpaid data plans, and account inquiries.',
-      'Performed structured first-level troubleshooting for mobile data connectivity issues to restore service promptly.',
-      'Educated and assisted customers with Value-Added Services (VAS) activation, plan benefits, and billing clarity.',
+      'Handled inbound customer calls related to mobile recharge offers and data plans.',
+      'Assisted customers with data connectivity and network-related troubleshooting.',
+      'Provided clear information about new recharge offers and Value-Added Services (VAS).',
+      'Resolved customer queries promptly while maintaining service quality and customer satisfaction.',
     ],
     tags: ['Inbound Telecom', 'Connectivity Troubleshooting', 'Plan Advisory', 'VAS'],
   },

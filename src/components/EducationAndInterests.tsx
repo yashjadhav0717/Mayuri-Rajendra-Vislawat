@@ -11,96 +11,80 @@ const INTEREST_ICON_MAP: Record<InterestItem['icon'], typeof Compass> = {
 
 export function EducationAndInterests() {
   return (
-    <section id="education" className="bg-white py-14 sm:py-20">
+    <section id="education" className="bg-white py-10 sm:py-14">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl">
           <p className="text-xs font-bold uppercase tracking-widest text-[#D97706]">
-            Credentials &amp; Perspective
+            Credentials &amp; Interests
           </p>
-          <h2 className="mt-2 font-heading text-2xl font-extrabold text-[#0F172A] sm:text-3xl">
-            Academic Foundation &amp; Personal Interests
+          <h2 className="mt-1.5 font-heading text-2xl font-extrabold text-[#0F172A] sm:text-3xl">
+            Education &amp; Personal Interests
           </h2>
         </div>
 
-        <div className="print-single-col mt-10 grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <div className="print-single-col mt-7 grid grid-cols-1 gap-5 lg:grid-cols-2">
           {/* Left Card: Academic Credentials */}
-          <div className="exec-card rounded-2xl p-6 sm:p-8">
-            <div className="flex items-center gap-3 border-b border-[#E2E8F0] pb-4">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#0F172A] text-white">
-                <GraduationCap className="h-5 w-5 text-[#D97706]" />
+          <div className="exec-card rounded-2xl p-5 sm:p-6">
+            <div className="flex items-center gap-2.5 border-b border-[#E2E8F0] pb-3.5">
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#0F172A] text-white">
+                <GraduationCap className="h-4 w-4 text-[#D97706]" />
               </span>
-              <div>
-                <h3 className="font-heading text-lg font-bold text-[#0F172A]">
-                  Academic Credentials
-                </h3>
-                <p className="text-xs text-[#64748B]">
-                  Commerce &amp; State Board Qualifications
-                </p>
-              </div>
+              <h3 className="font-heading text-base font-bold text-[#0F172A]">
+                Academic Qualification
+              </h3>
             </div>
 
-            <div className="mt-5 space-y-4">
+            <div className="mt-4 space-y-2.5">
               {EDUCATION_DATA.map((edu, index) => (
                 <div
                   key={edu.id}
-                  className={`rounded-xl border p-4 ${
+                  className={`flex items-center justify-between gap-3 rounded-xl border px-4 py-3 ${
                     index === 0
                       ? 'border-[#0F172A]/20 bg-[#F8FAFC]'
                       : 'border-[#E2E8F0] bg-white'
                   }`}
                 >
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      <h4 className="font-heading text-sm font-bold text-[#0F172A] sm:text-base">
-                        {edu.degree}
-                      </h4>
-                      <p className="mt-1 text-sm font-medium text-[#1E293B]">
-                        {edu.institution}
-                      </p>
-                      <p className="mt-1 text-xs text-[#64748B]">{edu.focus}</p>
-                    </div>
-                    <span className="shrink-0 rounded-md border border-[#E2E8F0] bg-white px-2.5 py-1 text-xs font-bold text-[#0F172A]">
-                      {edu.shortCode}
-                    </span>
+                  <div>
+                    <h4 className="font-heading text-sm font-bold text-[#0F172A]">
+                      {edu.degree}
+                    </h4>
+                    <p className="mt-0.5 text-xs font-medium text-[#475569]">
+                      {edu.institution}
+                    </p>
                   </div>
+                  <span className="shrink-0 rounded-md border border-[#E2E8F0] bg-white px-2.5 py-1 text-xs font-bold text-[#0F172A]">
+                    {edu.shortCode}
+                  </span>
                 </div>
               ))}
             </div>
           </div>
 
-          {/* Right Card: Beyond Work & Interests */}
-          <div className="exec-card rounded-2xl p-6 sm:p-8">
-            <div className="flex items-center gap-3 border-b border-[#E2E8F0] pb-4">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#D97706]/10 text-[#D97706]">
-                <Compass className="h-5 w-5" />
+          {/* Right Card: Interests */}
+          <div className="exec-card rounded-2xl p-5 sm:p-6">
+            <div className="flex items-center gap-2.5 border-b border-[#E2E8F0] pb-3.5">
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#D97706]/10 text-[#D97706]">
+                <Compass className="h-4 w-4" />
               </span>
-              <div>
-                <h3 className="font-heading text-lg font-bold text-[#0F172A]">
-                  Beyond Work &amp; Interests
-                </h3>
-                <p className="text-xs text-[#64748B]">
-                  Personal pursuits that fuel clarity, focus, and resilience
-                </p>
-              </div>
+              <h3 className="font-heading text-base font-bold text-[#0F172A]">
+                Hobbies &amp; Interests
+              </h3>
             </div>
 
-            <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
               {INTERESTS_DATA.map((interest) => {
                 const Icon = INTEREST_ICON_MAP[interest.icon];
                 return (
                   <div
                     key={interest.id}
-                    className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 transition hover:border-[#CBD5E1]"
+                    className="flex items-center gap-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-3"
                   >
-                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-white text-[#0F172A] shadow-xs ring-1 ring-[#E2E8F0]">
+                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white text-[#0F172A] shadow-xs ring-1 ring-[#E2E8F0]">
                       <Icon className="h-4 w-4 text-[#D97706]" />
                     </span>
-                    <h4 className="mt-3 font-heading text-sm font-bold text-[#0F172A]">
+                    <span className="font-heading text-xs font-bold text-[#0F172A] sm:text-sm">
                       {interest.title}
-                    </h4>
-                    <p className="mt-1 text-xs leading-relaxed text-[#475569]">
-                      {interest.description}
-                    </p>
+                    </span>
                   </div>
                 );
               })}
